@@ -4,7 +4,7 @@ Welcome to the GestionAbsence wiki!
 ## Diagramme des classes 
 ### Version 0.1
 
-![](https://lh3.googleusercontent.com/hz4dAQSmbe4_fkAvrsIOHAaZKWvJB-WzaNvlGHKWVE0kuXU-P6tiB_JpmBZTyDC6SbdXvcH2ltrYPxg=w1342-h519)
+![](https://github.com/anouarattn/GestionAbsenceDocs/blob/master/projetDesign/diagrammeClasses0.1.PNG)
 
 ### Version 0.2
 
