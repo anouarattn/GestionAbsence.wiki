@@ -16,9 +16,11 @@ Welcome to the GestionAbsence wiki!
 
 Une classe de formation passe durant ses années d'études par un X nombre d'états, X sera égale au nombre d'années d'études pour la filière à laquelle appartient la classe
 
-_Par Exemple : une classe d'une filière d'ingénieur va passer par 3 états, chaque état correspond a une année universitaire_
+_Par Exemple : une classe d'une filière d'ingénieur va passer par 3 états, chaque état correspond a une année universitaire_, a la fin l'état diplômé est attribué a la classe.
 
 Le nombre X dépend de la classe Type_Filiere
 
 ### Diagramme d'état transition de la classe _Classe_
 ![](https://github.com/anouarattn/GestionAbsenceDocs/blob/master/projetDesign/etatTransitionClasse0.1.PNG)
+
+
